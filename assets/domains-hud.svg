@@ -44,12 +44,12 @@
       </circle>
       <text x="0" y="5" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#38bdf8" filter="url(#glowS)">&lt;/&gt;</text>
     </g>
-    <text x="64" y="34" class="mono" font-size="11" fill="#38bdf8" font-weight="700">01 // ENGINEERING</text>
-    <text x="64" y="52" class="sans" font-size="15" fill="#f8fafc" font-weight="700">Software Engineer</text>
+    <text x="64" y="34" class="mono" font-size="11" fill="#38bdf8" font-weight="700">01 // INTEREST</text>
+    <text x="64" y="52" class="sans" font-size="15" fill="#f8fafc" font-weight="700">Software Engineering</text>
     <line x1="16" y1="70" x2="252" y2="70" stroke="#1e293b" stroke-width="1"/>
-    <text x="16" y="92" class="sans" font-size="12" fill="#cbd5e1">• Scalable Backend &amp; Full-Stack Apps</text>
-    <text x="16" y="114" class="sans" font-size="12" fill="#cbd5e1">• Clean Architecture &amp; Automation</text>
-    <text x="16" y="136" class="sans" font-size="12" fill="#cbd5e1">• High-Reliability APIs &amp; CLI Tools</text>
+    <text x="16" y="92" class="sans" font-size="12" fill="#cbd5e1">• Exploring Backend &amp; Full-Stack Dev</text>
+    <text x="16" y="114" class="sans" font-size="12" fill="#cbd5e1">• Learning Clean Code &amp; Automation</text>
+    <text x="16" y="136" class="sans" font-size="12" fill="#cbd5e1">• Building Practical Projects &amp; Tools</text>
     <rect x="16" y="149" width="76" height="14" rx="4" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.4"/>
     <text x="54" y="159" text-anchor="middle" class="mono" font-size="9.5" fill="#7dd3fc">BUILT TO SHIP</text>
   </g>
@@ -71,12 +71,12 @@
       </circle>
       <path d="M 0,-11 L 9,-7 L 9,2 C 9,8 0,12 0,12 C 0,12 -9,8 -9,2 L -9,-7 Z" fill="#3b0764" stroke="#e9d5ff" stroke-width="1.3" filter="url(#glowS)"/>
     </g>
-    <text x="64" y="34" class="mono" font-size="11" fill="#c084fc" font-weight="700">02 // OFFENSE &amp; DEFENSE</text>
+    <text x="64" y="34" class="mono" font-size="11" fill="#c084fc" font-weight="700">02 // INTEREST</text>
     <text x="64" y="52" class="sans" font-size="15" fill="#f8fafc" font-weight="700">Cyber Security</text>
     <line x1="16" y1="70" x2="252" y2="70" stroke="#2e1065" stroke-width="1"/>
-    <text x="16" y="92" class="sans" font-size="12" fill="#cbd5e1">• Application &amp; Network Security</text>
-    <text x="16" y="114" class="sans" font-size="12" fill="#cbd5e1">• Vulnerability Research &amp; AppSec</text>
-    <text x="16" y="136" class="sans" font-size="12" fill="#cbd5e1">• Secure-by-Design Code Auditing</text>
+    <text x="16" y="92" class="sans" font-size="12" fill="#cbd5e1">• Learning App &amp; Network Security</text>
+    <text x="16" y="114" class="sans" font-size="12" fill="#cbd5e1">• Exploring Ethical Hacking &amp; CTFs</text>
+    <text x="16" y="136" class="sans" font-size="12" fill="#cbd5e1">• Studying Secure-by-Design Coding</text>
     <rect x="16" y="149" width="96" height="14" rx="4" fill="#a855f7" fill-opacity="0.18" stroke="#a855f7" stroke-opacity="0.45"/>
     <text x="64" y="159" text-anchor="middle" class="mono" font-size="9.5" fill="#d8b4fe">SECURITY MINDED</text>
   </g>
@@ -100,12 +100,12 @@
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4.5s" repeatCount="indefinite"/>
       </g>
     </g>
-    <text x="64" y="34" class="mono" font-size="11" fill="#818cf8" font-weight="700">03 // DECENTRALIZED</text>
+    <text x="64" y="34" class="mono" font-size="11" fill="#818cf8" font-weight="700">03 // INTEREST</text>
     <text x="64" y="52" class="sans" font-size="15" fill="#f8fafc" font-weight="700">Web3 &amp; Smart Contracts</text>
     <line x1="16" y1="70" x2="252" y2="70" stroke="#1e293b" stroke-width="1"/>
-    <text x="16" y="92" class="sans" font-size="12" fill="#cbd5e1">• Solidity &amp; EVM Smart Contracts</text>
-    <text x="16" y="114" class="sans" font-size="12" fill="#cbd5e1">• Smart Contract Security &amp; Audits</text>
-    <text x="16" y="136" class="sans" font-size="12" fill="#cbd5e1">• Decentralized Apps &amp; On-Chain Tools</text>
+    <text x="16" y="92" class="sans" font-size="12" fill="#cbd5e1">• Exploring Solidity &amp; EVM Contracts</text>
+    <text x="16" y="114" class="sans" font-size="12" fill="#cbd5e1">• Studying Smart Contract Security</text>
+    <text x="16" y="136" class="sans" font-size="12" fill="#cbd5e1">• Experimenting with Web3 &amp; DApps</text>
     <rect x="16" y="149" width="84" height="14" rx="4" fill="#6366f1" fill-opacity="0.18" stroke="#818cf8" stroke-opacity="0.45"/>
     <text x="58" y="159" text-anchor="middle" class="mono" font-size="9.5" fill="#c7d2fe">ON-CHAIN LAB</text>
   </g>
