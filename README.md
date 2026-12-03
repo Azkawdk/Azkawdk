@@ -33,12 +33,6 @@ Here, I learn, experiment, and build projects around software, security, and Web
 
 `Application Security` · `Secure Development` · `Automation` · `Blockchain` · `Smart Contracts`
 
-### `GITHUB SIGNAL`
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Azkawdk&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=bc8cff&text_color=c9d1d9" alt="Azkawdk's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azkawdk&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Most used languages" />
-</div>
 
 ---
 
