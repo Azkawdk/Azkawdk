@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:7c3aed&height=210&section=header&text=AZKAWDK&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%E2%80%A2%20CYBER%20SECURITY%20%E2%80%A2%20WEB3&descSize=16&descAlignY=60&descColor=c4b5fd&animation=twinkling" width="100%" alt="AZKAWDK Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:7c3aed&height=210&section=header&text=Muhammad%20Rillo%20Aditya%20Azka%20Saputra&fontSize=32&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%E2%80%A2%20CYBER%20SECURITY%20%E2%80%A2%20WEB3&descSize=16&descAlignY=58&descColor=c4b5fd&animation=twinkling" width="100%" alt="Muhammad Rillo Aditya Azka Saputra Header" />
 
 <!-- Animated Terminal Typing Subtitle -->
 <a href="https://github.com/Azkawdk">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=900&color=A855F7&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=45&lines=%3E+Software+Engineer+%2F%2F+Building+Scalable+Systems;%3E+Cyber+Security+%2F%2F+Breaking+To+Secure;%3E+Web3+Explorer+%2F%2F+Smart+Contracts+%26+DApps;%3E+Curiosity+is+the+exploit.+Knowledge+is+the+patch." alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=A855F7&center=true&vCenter=true&multiline=false&repeat=true&width=780&height=45&lines=Hi%2C+I'm+Muhammad+Rillo+Aditya+Azka+Saputra;%3E+Software+Engineer+%2F%2F+Building+Scalable+Systems;%3E+Cyber+Security+%2F%2F+Breaking+To+Secure;%3E+Web3+Explorer+%2F%2F+Smart+Contracts+%26+DApps;%3E+Curiosity+is+the+exploit.+Knowledge+is+the+patch." alt="Typing Animation" />
 </a>
 
 <br/>
@@ -38,7 +38,7 @@
   <img src="./assets/whoami-hud.svg" width="100%" alt="Whoami Terminal HUD" />
 </div>
 
-I approach technology from both sides of the glass: **how to engineer it cleanly** and **how to break and harden it**.
+I'm **Muhammad Rillo Aditya Azka Saputra** (`@Azkawdk`) — I approach technology from both sides of the glass: **how to engineer it cleanly** and **how to break and harden it**.
 My work sits at the intersection of **Software Engineering**, **Cyber Security**, and **Web3** — building practical systems, analyzing attack surfaces, and exploring decentralized protocols in safe lab environments.
 
 <br/>
